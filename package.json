@@ -1,0 +1,16 @@
+{
+  "name": "foliart",
+  "version": "1.0.0",
+  "description": "Foliart — strona firmowa (oklejanie folią mebli, pojazdów, szkła i powierzchni komercyjnych)",
+  "private": true,
+  "scripts": {
+    "build": "echo 'Static HTML project - no build required'",
+    "start": "python3 server.py"
+  },
+  "keywords": ["foliart", "static-website"],
+  "author": "",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@vercel/analytics": "^1.4.1"
+  }
+}
