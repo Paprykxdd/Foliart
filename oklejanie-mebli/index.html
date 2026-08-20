@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meble — realizacje oklejania folią | Foliart</title>
+  <link rel="icon" type="image/png" href="/assets/logo.png">
+  <link rel="apple-touch-icon" href="/assets/logo.png">
+
+<meta name="description" content="Oklejanie mebli, frontów kuchennych, szaf, drzwi i lodówek folią 3M Di-Noc. Zobacz realizacje Foliart — certyfikowany wykonawca, gwarancja producenta.">
+<!-- Canonical URL -->
+<link rel="canonical" href="https://foliart.pl/oklejanie-mebli/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Oklejanie mebli folią 3M Di-Noc — Foliart Ruda Śląska">
+<meta property="og:description" content="Oklejanie frontów kuchennych, szaf i mebli folią 3M Di-Noc. Efekt drewna, betonu lub matu bez wymiany frontów. Certyfikowany wykonawca, gwarancja producenta.">
+<meta property="og:url" content="https://foliart.pl/oklejanie-mebli/">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:site_name" content="Foliart sp. z o.o.">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Oklejanie mebli folią 3M Di-Noc — Foliart Ruda Śląska">
+<meta name="twitter:description" content="Oklejanie frontów kuchennych, szaf i mebli folią 3M Di-Noc. Efekt drewna, betonu lub matu bez wymiany frontów. Certyfikowany wykonawca, gwarancja producenta.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg: #0A0A0A;
+    --bg-card: #111111;
+    --navy: #0F1F4D;
+    --blue-deep: #1E3A8A;
+    --blue-bright: #3B82F6;
+    --white: #F5F6F8;
+    --grey: #8189A0;
+    --grey-line: #222222;
+    --grid: 1200px;
+  }
+
+  *{ margin:0; padding:0; box-sizing:border-box; }
+  html{ scroll-behavior:smooth; }
+  body{
+    background:var(--bg);
+    color:var(--white);
+    font-family:'Outfit', sans-serif;
+    overflow-x:hidden;
+  }
+  h1,h2,h3,.disp{
+    font-family:'Outfit', sans-serif;
+    text-transform:uppercase;
+    letter-spacing:0.01em;
+  }
+  .wrap{ max-width:var(--grid); margin:0 auto; padding:0 32px; }
+  .visually-hidden{ position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; }
+  a{ color:inherit; text-decoration:none; }
+  .nb{ white-space:nowrap; }
+  a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible{
+    outline:2px solid var(--blue-bright); outline-offset:3px; border-radius:2px;
+  }
+
+  .ph{
+    position:relative;
+    background:#141414;
+    display:flex; align-items:center; justify-content:center;
+    color:#454545; font-size:11px; letter-spacing:0.1em; text-transform:uppercase;
+    overflow:hidden; text-align:center; padding:8px;
+  }
+
+  /* ============ NAV (identyczna jak strona główna) ============ */
+  header{ position:fixed; top:0; left:0; right:0; z-index:100; background:var(--navy); border-bottom:1px solid rgba(255,255,255,0.08); }
+  nav{ display:flex; align-items:center; justify-content:space-between; padding:18px 32px; max-width:var(--grid); margin:0 auto; }
+  .logo{ display:flex; align-items:center; }
+  .logo a{ display:flex; align-items:center; }
+  .logo img{ height:40px; width:auto; display:block; }
+  .navlinks{ display:flex; gap:18px 30px; align-items:center; font-size:14px; font-weight:500; flex-wrap:wrap; justify-content:flex-end; }
+  .navlinks a:not(.cta-btn){ color:rgba(245,246,248,0.85); padding:8px 14px; border-radius:2px; transition:.2s ease; }
+  .navlinks a.current{ background:var(--white); color:#0A0A0A; }
+  .navlinks a:not(.cta-btn):not(.current):hover{ background:var(--white); color:#0A0A0A; }
+  .cta-btn{ background:var(--blue-bright); color:#fff; padding:11px 22px; font-size:13px; font-weight:600; border-radius:2px; border:1px solid var(--blue-bright); transition:.2s ease; }
+  .cta-btn:hover{ background:transparent; color:var(--blue-bright); }
+  /* ============ MOBILE MENU (hamburger) ============ */
+  .burger{ display:none; flex-direction:column; justify-content:center; align-items:center; gap:5px; width:44px; height:44px; background:none; border:none; cursor:pointer; padding:0; z-index:110; }
+  .burger span{ display:block; width:24px; height:2px; background:#fff; border-radius:1px; transition:transform .25s ease, opacity .25s ease; }
+  .burger.open span:nth-child(1){ transform:translateY(7px) rotate(45deg); }
+  .burger.open span:nth-child(2){ opacity:0; }
+  .burger.open span:nth-child(3){ transform:translateY(-7px) rotate(-45deg); }
+  .mobile-panel{ display:none; position:fixed; top:64px; left:0; right:0; bottom:0; z-index:99; background:var(--navy); padding:24px 32px; overflow-y:auto; }
+  .mobile-panel.open{ display:flex; flex-direction:column; gap:6px; }
+  .mobile-panel a{ color:rgba(245,246,248,0.9); font-size:17px; font-weight:600; padding:16px 4px; border-bottom:1px solid rgba(255,255,255,0.1); }
+  .mobile-panel a.cta-btn{ margin-top:16px; text-align:center; border-bottom:1px solid var(--blue-bright); }
+
+
+  /* ============ PAGE HERO (kompaktowy, nie pełnoekranowy jak na home) ============ */
+  .page-hero{ padding:150px 0 56px; border-bottom:1px solid var(--grey-line); }
+  .breadcrumb{ font-size:12px; color:var(--grey); margin-bottom:18px; }
+  .breadcrumb a:hover{ color:var(--blue-bright); }
+  .page-hero h1{ font-size:clamp(32px,4.6vw,52px); font-weight:800; margin-bottom:14px; }
+  .page-hero p{ color:var(--grey); font-size:15px; max-width:560px; line-height:1.7; }
+
+  /* ============ FILTER BAR ============ */
+  .filter-bar{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:28px 0; flex-wrap:wrap; gap:16px;
+  }
+  .filter-bar-inner{ display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:16px; width:100%; }
+  .filters{ display:flex; gap:10px; flex-wrap:wrap; align-items:flex-start; }
+  .filters button{
+    background:transparent; border:1px solid var(--grey-line); color:var(--grey);
+    padding:9px 18px; font-size:13px; font-family:'Outfit', sans-serif; border-radius:2px; cursor:pointer;
+    transition:.2s ease;
+  }
+  .filters button:hover{ border-color:var(--blue-bright); color:var(--white); }
+  .filters button.active{ background:var(--blue-bright); border-color:var(--blue-bright); color:#fff; }
+  .result-count{ font-size:13px; color:var(--grey); }
+  .result-count b{ color:var(--white); }
+
+  /* ============ GALLERY GRID ============ */
+  .gallery{ padding:8px 0 100px; }
+  .gal-grid{ display:grid; grid-template-columns:repeat(3, 1fr); gap:2px; }
+  .gal-item{ display:none; }
+  .gal-item.show{ display:block; }
+  .gal-card{
+    position:relative; border:1px solid var(--grey-line); overflow:hidden; cursor:pointer;
+  }
+  .gal-card .ph{ aspect-ratio:4/3.2; transition:transform .5s ease; }
+  .gal-card:hover .ph{ transform:scale(1.05); }
+  .gal-card:hover{ border-color:var(--blue-bright); }
+  .gal-info{ padding:16px 18px 20px; background:var(--bg-card); }
+  .gal-info .gal-tag{ font-size:11px; letter-spacing:0.1em; color:var(--blue-bright); font-weight:600; margin-bottom:8px; display:block; }
+  .gal-info h3{ font-size:16px; font-weight:700; margin-bottom:8px; letter-spacing:0; text-transform:none; }
+  .gal-meta{ display:flex; flex-wrap:wrap; gap:6px 14px; font-size:12px; color:var(--grey); }
+  .gal-meta span{ display:flex; align-items:center; gap:5px; }
+  .gal-meta span::before{ content:''; width:4px; height:4px; border-radius:50%; background:var(--blue-bright); flex-shrink:0; }
+
+  /* ============ TECH NOTE STRIP / SZYBKIE ODPOWIEDZI (step-by-step) ============ */
+  .tech-strip{ background:var(--bg-card); border-top:1px solid var(--grey-line); border-bottom:1px solid var(--grey-line); padding:64px 0; }
+  .tech-strip .tag{ font-size:12px; letter-spacing:0.18em; color:var(--blue-bright); font-weight:600; margin-bottom:12px; display:block; }
+  .tech-strip h2{ font-size:clamp(24px,3.2vw,34px); font-weight:800; margin-bottom:40px; }
+  .tech-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:40px; position:relative; }
+  .tech-col{ position:relative; padding-left:28px; }
+  .tech-col::before{
+    content:''; position:absolute; left:0; top:4px; width:11px; height:11px; border-radius:50%;
+    background:var(--blue-bright); box-shadow:0 0 0 3px rgba(59,130,246,0.18);
+  }
+  .tech-col::after{
+    content:''; position:absolute; left:5px; top:18px; width:1px; bottom:-40px;
+    background:var(--grey-line);
+  }
+  .tech-grid .tech-col:nth-child(3)::after{ display:none; }
+  .tech-col h3{ font-size:16px; font-weight:700; margin-bottom:12px; letter-spacing:0; text-transform:none; }
+  .tech-col p{ font-size:14px; color:var(--grey); line-height:1.7; }
+  .tech-col ul{ list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:9px; }
+  .tech-col ul li{
+    font-size:14px; color:var(--grey); line-height:1.55;
+    padding-left:16px; position:relative;
+  }
+  .tech-col ul li::before{
+    content:'▸'; position:absolute; left:0; top:0; color:var(--blue-bright); font-size:12px;
+  }
+
+  /* ============ CTA STRIP ============ */
+  .cta-strip{ padding:90px 0; text-align:center; }
+  .cta-strip h2{ font-size:clamp(26px,4vw,40px); margin-bottom:16px; }
+  .cta-strip p{ color:var(--grey); margin-bottom:28px; font-size:15px; }
+
+  footer{ border-top:1px solid var(--grey-line); padding:40px 0; }
+  .footer-bottom{ display:flex; justify-content:space-between; font-size:12px; color:var(--grey); flex-wrap:wrap; gap:10px; }
+
+  @media (max-width: 900px){
+    .wrap{ padding:0 20px; }
+    .navlinks{ display:none; }
+    .burger{ display:flex; }
+    .gal-grid{ grid-template-columns:repeat(2,1fr); }
+    .tech-grid{ grid-template-columns:1fr; gap:28px; }
+  }
+  @media (max-width: 600px){
+    .gal-grid{ grid-template-columns:1fr; }
+    .filter-bar{ flex-direction:column; align-items:flex-start; }
+  }
+
+  /* ============ REVIEWS / REKOMENDACJE ============ */
+  /* ============ REVIEWS WIDGET STATES ============ */
+  .reviews-loading{
+    display:flex; align-items:center; justify-content:center;
+    gap:12px; padding:48px 0; color:var(--grey); font-size:14px;
+  }
+  .reviews-loading::before{
+    content:''; width:20px; height:20px; border-radius:50%;
+    border:2px solid var(--grey-line); border-top-color:var(--blue-bright);
+    animation:spin .8s linear infinite; flex-shrink:0;
+  }
+  @keyframes spin{ to{ transform:rotate(360deg); } }
+  .reviews-error{
+    padding:32px; border:1px solid var(--grey-line); background:var(--bg-card);
+    color:var(--grey); font-size:14px; line-height:1.6; text-align:center;
+  }
+  .reviews-footer{
+    margin-top:32px; display:flex; align-items:center; justify-content:space-between;
+    flex-wrap:wrap; gap:12px;
+  }
+  .reviews-footer a{
+    font-size:13px; color:var(--blue-bright); text-decoration:underline;
+    text-underline-offset:3px;
+  }
+  .reviews-footer a:hover{ color:var(--white); }
+  .reviews-google-badge{
+    display:flex; align-items:center; gap:8px;
+    font-size:12px; color:var(--grey);
+  }
+  .reviews-rating-summary{
+    display:flex; align-items:center; gap:10px; margin-bottom:32px;
+  }
+  .reviews-rating-score{
+    font-size:36px; font-weight:800; color:var(--white); line-height:1;
+  }
+  .reviews-rating-meta{ display:flex; flex-direction:column; gap:4px; }
+  .reviews-rating-stars{ display:flex; gap:2px; }
+  .reviews-rating-stars span{ color:var(--blue-bright); font-size:16px; }
+  .reviews-rating-count{ font-size:12px; color:var(--grey); }
+  .reviews-dev-note{
+    background:#1a1200; border:1px solid #3a2800; padding:16px 20px;
+    font-size:12px; color:#a07830; line-height:1.6; margin-bottom:32px;
+    font-family:monospace;
+  }
+
+  .reviews{ padding:80px 0; border-top:1px solid var(--grey-line); }
+  .reviews .sec-label{
+    font-size:11px; font-weight:700; letter-spacing:0.14em;
+    color:var(--blue-bright); text-transform:uppercase; margin-bottom:12px;
+  }
+  .reviews .sec-title{
+    font-size:clamp(24px,3.5vw,36px); font-weight:800; text-transform:uppercase;
+    letter-spacing:0.01em; margin-bottom:48px;
+  }
+  .reviews-grid{
+    display:grid; grid-template-columns:1fr 1fr; gap:24px;
+  }
+  .review-card{
+    background:var(--bg-card); border:1px solid var(--grey-line);
+    padding:36px; display:flex; flex-direction:column; gap:24px;
+    position:relative;
+  }
+  .review-card::before{
+    content:'"'; position:absolute; top:24px; right:28px;
+    font-size:80px; line-height:1; color:var(--blue-bright);
+    opacity:0.15; font-family:'Outfit', sans-serif; font-weight:800;
+    pointer-events:none;
+  }
+  .review-quote{
+    font-size:15px; line-height:1.75; color:var(--grey);
+    flex:1; font-style:italic;
+  }
+  .review-author{ display:flex; align-items:center; gap:16px; }
+  .review-avatar{
+    width:44px; height:44px; border-radius:50%; flex-shrink:0;
+    background:var(--navy); border:1px solid var(--grey-line);
+    display:flex; align-items:center; justify-content:center;
+    font-size:14px; font-weight:700; color:var(--blue-bright);
+    letter-spacing:0.04em;
+  }
+  .review-meta{ display:flex; flex-direction:column; gap:3px; }
+  .review-name{ font-size:14px; font-weight:700; color:var(--white); }
+  .review-role{ font-size:12px; color:var(--grey); }
+  .review-stars{
+    display:flex; gap:3px; margin-bottom:4px;
+  }
+  .review-stars span{
+    color:var(--blue-bright); font-size:14px; line-height:1;
+  }
+  @media (max-width:768px){
+    .reviews{ padding:56px 0; }
+    .reviews-grid{ grid-template-columns:1fr; gap:16px; }
+    .review-card{ padding:28px; }
+  }
+  @media (max-width:600px){
+    .review-card::before{ font-size:60px; top:18px; right:20px; }
+  }
+
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "serviceType": "Oklejanie mebli folią",
+  "name": "Oklejanie mebli folią 3M Di-Noc",
+  "description": "Profesjonalne oklejanie frontów kuchennych, szaf, drzwi i lodówek folią 3M Di-Noc. Realizacje na wymiar, gwarancja producenta.",
+  "provider": {
+    "@type": "LocalBusiness",
+    "name": "Foliart sp. z o.o.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Kłodnicka 97",
+      "addressLocality": "Ruda Śląska",
+      "addressCountry": "PL"
+    },
+    "telephone": "+48455512716"
+  },
+  "areaServed": {
+    "@type": "State",
+    "name": "Śląskie"
+  }
+}
+
+  // ============ GOOGLE REVIEWS WIDGET ============
+  // Konfiguracja — programista WordPress podmienia FOLIART_PLACES_API_KEY i FOLIART_PLACE_ID
+  // przed wdrożeniem produkcyjnym. Klucz API nigdy nie powinien być w publicznym repozytorium Git.
+  // Klucz należy ograniczyć w Google Cloud Console do konkretnej domeny (HTTP referrer restriction).
+  const FOLIART_PLACES_API_KEY = 'WSTAW_KLUCZ_API_GOOGLE_PLACES_TUTAJ';
+  const FOLIART_PLACE_ID       = 'WSTAW_PLACE_ID_WIZYTOWKI_FOLIART_TUTAJ';
+  const FOLIART_REVIEWS_MAX    = 5;   // ile recenzji wyświetlać (max 5 wg Google Places API)
+  const FOLIART_MIN_RATING     = 4;   // pokaż tylko recenzje z oceną >= tej wartości (0 = wszystkie)
+  const FOLIART_CACHE_MINUTES  = 60;  // czas cache w localStorage (minuty)
+
+  (function foliartReviews(){
+    const root = document.getElementById('reviews-widget');
+    if (!root) return;
+
+    // --- STAN DEWELOPERSKI (brak klucza API) ---
+    if (
+      FOLIART_PLACES_API_KEY === 'WSTAW_KLUCZ_API_GOOGLE_PLACES_TUTAJ' ||
+      FOLIART_PLACE_ID === 'WSTAW_PLACE_ID_WIZYTOWKI_FOLIART_TUTAJ'
+    ){
+      root.innerHTML = `
+        <div class="reviews-dev-note">
+          [TRYB DEWELOPERSKI] Sekcja recenzji Google wymaga konfiguracji przed publikacją:<br>
+          1. Pobierz klucz Google Places API z Google Cloud Console<br>
+          2. Znajdź Place ID wizytówki Foliart: https://developers.google.com/maps/documentation/places/web-service/place-id<br>
+          3. Ustaw FOLIART_PLACES_API_KEY i FOLIART_PLACE_ID w kodzie (w tym pliku lub przez zmienną środowiskową WordPress)<br>
+          4. Ogranicz klucz API do domeny foliart.pl w Google Cloud Console (HTTP referrer restriction)
+        </div>
+        <div class="reviews-grid">
+          ${buildPlaceholderCards()}
+        </div>`;
+      return;
+    }
+
+    // --- CACHE (localStorage) ---
+    const CACHE_KEY = 'foliart_reviews_cache';
+    function getCache(){
+      try {
+        const raw = localStorage.getItem(CACHE_KEY);
+        if (!raw) return null;
+        const { data, ts } = JSON.parse(raw);
+        if (Date.now() - ts > FOLIART_CACHE_MINUTES * 60 * 1000) return null;
+        return data;
+      } catch(e){ return null; }
+    }
+    function setCache(data){
+      try { localStorage.setItem(CACHE_KEY, JSON.stringify({ data, ts: Date.now() })); }
+      catch(e){ /* localStorage niedostępny - ignorujemy */ }
+    }
+
+    // --- RENDER ---
+    function renderReviews(place){
+      const reviews = (place.reviews || [])
+        .filter(r => r.rating >= FOLIART_MIN_RATING)
+        .slice(0, FOLIART_REVIEWS_MAX);
+
+      const starsHtml = r => '★'.repeat(r.rating) + '☆'.repeat(5 - r.rating);
+      const mapsUrl = `https://www.google.com/maps/place/?q=place_id:${FOLIART_PLACE_ID}`;
+
+      const avgStars = place.rating || 5;
+      const totalRatings = place.user_ratings_total || 0;
+
+      root.innerHTML = `
+        <div class="reviews-rating-summary">
+          <span class="reviews-rating-score">${avgStars.toFixed(1)}</span>
+          <div class="reviews-rating-meta">
+            <div class="reviews-rating-stars">${'<span>★</span>'.repeat(Math.round(avgStars))}</div>
+            <span class="reviews-rating-count">${totalRatings} opinii w Google</span>
+          </div>
+        </div>
+        <div class="reviews-grid">
+          ${reviews.map(r => `
+            <article class="review-card">
+              <div class="review-stars" aria-label="Ocena: ${r.rating} na 5">
+                ${'<span>★</span>'.repeat(r.rating)}${'<span style="opacity:.3">★</span>'.repeat(5-r.rating)}
+              </div>
+              <p class="review-quote">${escHtml(r.text)}</p>
+              <div class="review-author">
+                <div class="review-avatar" aria-hidden="true">
+                  ${r.profile_photo_url
+                    ? `<img src="${r.profile_photo_url}" alt="" width="44" height="44" style="border-radius:50%;object-fit:cover;">`
+                    : escHtml(initials(r.author_name))
+                  }
+                </div>
+                <div class="review-meta">
+                  <span class="review-name">${escHtml(r.author_name)}</span>
+                  <span class="review-role">${escHtml(r.relative_time_description)}</span>
+                </div>
+              </div>
+            </article>`).join('')}
+        </div>
+        <div class="reviews-footer">
+          <a href="${mapsUrl}" target="_blank" rel="noopener noreferrer">
+            Zobacz wszystkie opinie w Google Maps →
+          </a>
+          <span class="reviews-google-badge">Recenzje z Google</span>
+        </div>`;
+    }
+
+    function escHtml(str){
+      return String(str)
+        .replace(/&/g,'&amp;').replace(/</g,'&lt;')
+        .replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+    }
+    function initials(name){
+      return (name || '?').split(' ').map(w => w[0]).join('').slice(0,2).toUpperCase();
+    }
+    function buildPlaceholderCards(){
+      return Array(2).fill(0).map((_, i) => `
+        <article class="review-card" style="opacity:.4">
+          <div class="review-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+          <p class="review-quote" style="font-style:italic">Tu pojawi się recenzja z Google po konfiguracji klucza API.</p>
+          <div class="review-author">
+            <div class="review-avatar" aria-hidden="true">?</div>
+            <div class="review-meta">
+              <span class="review-name">Klient Foliart</span>
+              <span class="review-role">Google Maps</span>
+            </div>
+          </div>
+        </article>`).join('');
+    }
+
+    function showError(msg){
+      root.innerHTML = `<div class="reviews-error">${msg}</div>`;
+    }
+
+    // --- FETCH (Google Places API v1 przez Places Details) ---
+    async function fetchReviews(){
+      // Sprawdzamy cache
+      const cached = getCache();
+      if (cached){ renderReviews(cached); return; }
+
+      root.innerHTML = '<div class="reviews-loading">Wczytywanie opinii…</div>';
+
+      // Google Places API (legacy v1 - Places Details) - działa z kluczem API z przeglądarki
+      // przy odpowiednim HTTP referrer restriction w Google Cloud Console
+      const fields = 'reviews,rating,user_ratings_total';
+      const url = `https://maps.googleapis.com/maps/api/place/details/json?place_id=${FOLIART_PLACE_ID}&fields=${fields}&language=pl&key=${FOLIART_PLACES_API_KEY}`;
+
+      try {
+        const resp = await fetch(url);
+        if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+        const data = await resp.json();
+
+        if (data.status === 'REQUEST_DENIED'){
+          showError('Błąd autoryzacji Google API. Sprawdź klucz API i ograniczenia domeny w Google Cloud Console.');
+          return;
+        }
+        if (data.status !== 'OK' || !data.result){
+          showError('Nie udało się pobrać opinii z Google. Spróbuj odświeżyć stronę.');
+          return;
+        }
+
+        setCache(data.result);
+        renderReviews(data.result);
+
+      } catch(e){
+        // Sieć niedostępna lub CORS — pokazujemy ciche placeholdery, nie błąd techniczny
+        root.innerHTML = `<div class="reviews-grid">${buildPlaceholderCards()}</div>`;
+      }
+    }
+
+    // Uruchamiamy przy wczytaniu
+    fetchReviews();
+  })();
+
+</script>
+</head>
+<body>
+
+<header>
+  <nav aria-label="Menu główne">
+    <div class="logo"><a href="/" aria-label="Foliart — strona główna"><img src="/assets/logo.png" alt="Foliart — sztuka oklejania" width="119" height="80"></a></div>
+    <div class="navlinks">
+      <a href="/oklejanie-mebli/" class="current">Meble</a>
+      <a href="/oklejanie-pojazdow/">Samochody</a>
+      <a href="/oklejanie-szkla/">Szklenia</a>
+      <a href="/oklejanie-komercyjne/">Projekty komercyjne</a>
+      <a href="/#trust">O nas</a>
+      <a href="/#contact">Kontakt</a>
+      <a href="/#contact" class="cta-btn">Zapytaj <span class="nb">o realizację</span></a>
+    </div>
+    <button type="button" class="burger" id="burgerBtn" aria-label="Otwórz menu" aria-expanded="false" aria-controls="mobilePanel"><span></span><span></span><span></span></button>
+  </nav>
+  <nav class="mobile-panel" id="mobilePanel" inert aria-label="Menu mobilne">
+      <a href="/oklejanie-mebli/">Meble</a>
+      <a href="/oklejanie-pojazdow/">Samochody</a>
+      <a href="/oklejanie-szkla/">Szklenia</a>
+      <a href="/oklejanie-komercyjne/">Projekty komercyjne</a>
+      <a href="/#trust">O nas</a>
+      <a href="/#contact">Kontakt</a>
+      <a href="/#contact" class="cta-btn">Zapytaj <span class="nb">o realizację</span></a>
+  </nav>
+</header>
+
+<main>
+
+<section class="page-hero">
+  <div class="wrap">
+    <div class="breadcrumb"><a href="/">Strona główna</a> &nbsp;/&nbsp; Realizacje &nbsp;/&nbsp; Meble</div>
+    <h1>Realizacje — Meble</h1>
+    <p>Oklejanie frontów kuchennych, <span class="nb">szaf i</span> mebli folią 3M Di-Noc. Precyzyjne wykończenie, efekt drewna, betonu lub jednolitego matu — bez <span class="nb">wymiany frontów.</span></p>
+  </div>
+</section>
+
+<section class="filter-bar">
+  <div class="wrap filter-bar-inner">
+    <div class="filters" id="filters">
+      <button type="button" class="active" data-filter="all">Wszystkie</button>
+      <button type="button" data-filter="kuchnie">Kuchnie</button>
+      <button type="button" data-filter="szafy">Szafy</button>
+      <button type="button" data-filter="drzwi-wew">Drzwi wewnętrzne</button>
+      <button type="button" data-filter="drzwi-zew">Drzwi zewnętrzne</button>
+      <button type="button" data-filter="lodowki">Lodówki</button>
+      <button type="button" data-filter="fpf">FPF</button>
+    </div>
+    <div class="result-count"><b id="resCount">7</b> realizacji</div>
+  </div>
+</section>
+
+<section class="gallery">
+  <div class="wrap">
+    <h2 class="visually-hidden">Galeria realizacji — Meble</h2>
+    <div class="gal-grid" id="galGrid">
+
+      <article class="gal-item show" data-cat="kuchnie">
+        <div class="gal-card">
+          <figure class="ph">
+            <figcaption>ZDJĘCIE — KUCHNIA, FRONTY EFEKT BETONU</figcaption>
+          </figure>
+          <div class="gal-info">
+            <span class="gal-tag">KUCHNIE</span>
+            <h3>Fronty kuchenne — efekt betonu architektonicznego</h3>
+            <div class="gal-meta">
+              <span>3M Di-Noc, seria Beton</span>
+              <span>3 dni realizacji</span>
+              <span>Mieszkanie prywatne</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="gal-item show" data-cat="szafy">
+        <div class="gal-card">
+          <figure class="ph">
+            <figcaption>ZDJĘCIE — SZAFA WNĘKOWA, EFEKT DĄB</figcaption>
+          </figure>
+          <div class="gal-info">
+            <span class="gal-tag">SZAFY</span>
+            <h3>Szafa wnękowa — okleina <span class="nb">w odcieniu</span> dębu</h3>
+            <div class="gal-meta">
+              <span>3M Di-Noc, seria Wood</span>
+              <span>2 dni realizacji</span>
+              <span>Mieszkanie prywatne</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="gal-item show" data-cat="drzwi-wew">
+        <div class="gal-card">
+          <figure class="ph">
+            <figcaption>ZDJĘCIE — DRZWI WEWNĘTRZNE, EFEKT MAT GRAFIT</figcaption>
+          </figure>
+          <div class="gal-info">
+            <span class="gal-tag">DRZWI WEWNĘTRZNE</span>
+            <h3>Drzwi wewnętrzne — jednolity mat grafitowy</h3>
+            <div class="gal-meta">
+              <span>3M Di-Noc, seria Solid</span>
+              <span>1 dzień realizacji</span>
+              <span>Mieszkanie prywatne</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="gal-item show" data-cat="kuchnie">
+        <div class="gal-card">
+          <figure class="ph">
+            <figcaption>ZDJĘCIE — KUCHNIA, WYSPA EFEKT MARMURU</figcaption>
+          </figure>
+          <div class="gal-info">
+            <span class="gal-tag">KUCHNIE</span>
+            <h3>Wyspa kuchenna — okleina imitująca marmur</h3>
+            <div class="gal-meta">
+              <span>3M Di-Noc, seria Stone</span>
+              <span>2 dni realizacji</span>
+              <span>Mieszkanie prywatne</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="gal-item show" data-cat="lodowki">
+        <div class="gal-card">
+          <figure class="ph">
+            <figcaption>ZDJĘCIE — LODÓWKA, OKLEINA STAL SZCZOTKOWANA</figcaption>
+          </figure>
+          <div class="gal-info">
+            <span class="gal-tag">LODÓWKI</span>
+            <h3>Lodówka wolnostojąca — okleina stal szczotkowana</h3>
+            <div class="gal-meta">
+              <span>3M Di-Noc, seria Metal</span>
+              <span>1 dzień realizacji</span>
+              <span>Mieszkanie prywatne</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="gal-item show" data-cat="drzwi-zew">
+        <div class="gal-card">
+          <figure class="ph">
+            <figcaption>ZDJĘCIE — DRZWI ZEWNĘTRZNE, EFEKT DREWNA</figcaption>
+          </figure>
+          <div class="gal-info">
+            <span class="gal-tag">DRZWI ZEWNĘTRZNE</span>
+            <h3>Drzwi zewnętrzne — okleina <span class="nb">w odcieniu</span> drewna</h3>
+            <div class="gal-meta">
+              <span>3M Di-Noc, seria Wood (zewnętrzna)</span>
+              <span>1 dzień realizacji</span>
+              <span>Dom jednorodzinny</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="gal-item show" data-cat="fpf">
+        <div class="gal-card">
+          <figure class="ph">
+            <figcaption>ZDJĘCIE — BLAT KUCHENNY, FOLIA OCHRONNA FPF</figcaption>
+          </figure>
+          <div class="gal-info">
+            <span class="gal-tag">FPF</span>
+            <h3>Folia ochronna FPF — <span class="nb">blat i</span> fronty kuchenne</h3>
+            <div class="gal-meta">
+              <span>3M FPF, folia transparentna</span>
+              <span>1 dzień realizacji</span>
+              <span>Mieszkanie prywatne</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="tech-strip">
+  <div class="wrap">
+    <span class="tag">SZYBKIE ODPOWIEDZI</span>
+    <h2>O co pytacie najczęściej?</h2>
+    <div class="tech-grid">
+      <div class="tech-col">
+        <h3>Jak przebiega oklejanie mebli folią</h3>
+        <ul>
+          <li>Demontaż frontów</li>
+          <li>Oczyszczenie <span class="nb">i odtłuszczenie</span> powierzchni</li>
+          <li>Precyzyjne wycięcie <span class="nb">i nałożenie</span> folii 3M Di-Noc</li>
+          <li>Montaż okucia</li>
+          <li>Proces zwykle nie wymaga wymiany całych frontów</li>
+        </ul>
+      </div>
+      <div class="tech-col">
+        <h3>Trwałość <span class="nb">i gwarancja</span></h3>
+        <ul>
+          <li>Folie 3M Di-Noc objęte są gwarancją producenta</li>
+          <li>Przy prawidłowym montażu <span class="nb">i normalnym</span> użytkowaniu zachowują wygląd</li>
+          <li>Zachowują strukturę przez wiele lat</li>
+        </ul>
+      </div>
+      <div class="tech-col">
+        <h3>Dla projektantów <span class="nb">i architektów</span></h3>
+        <ul>
+          <li>Realizacje na podstawie dokumentacji projektowej</li>
+          <li>Dobór koloru <span class="nb">i struktury</span> folii zgodny ze specyfikacją materiałową</li>
+          <li>Zgodność <span class="nb">z projektem</span> wnętrza</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews" aria-label="Rekomendacje klientów">
+  <div class="wrap">
+    <p class="sec-label">Rekomendacje</p>
+    <h2 class="sec-title">Co mówią klienci</h2>
+    <div id="reviews-widget" class="reviews-widget-root"></div>
+  </div>
+</section>
+
+<section class="cta-strip">
+  <div class="wrap">
+    <h2>Masz drzwi, szafę lub meble do oklejenia?</h2>
+    <p>Wyślij darmowe zapytanie <span class="nb">o wycenę</span> — odpowiadamy <span class="nb">w ciągu</span> 24 <span class="nb">godzin roboczych.</span></p>
+    <a href="/#contact" class="cta-btn">Zapytaj <span class="nb">o realizację</span></a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap footer-bottom">
+    <span>© 2026 Foliart sp. z o.o.</span>
+    <span>Prototyp wizualny — podstrona Meble</span>
+  </div>
+</footer>
+
+<script>
+  const buttons = document.querySelectorAll('#filters button');
+  const items = document.querySelectorAll('.gal-item');
+  const resCount = document.getElementById('resCount');
+
+  buttons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      buttons.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const filter = btn.dataset.filter;
+      let visible = 0;
+      items.forEach(item => {
+        const match = filter === 'all' || item.dataset.cat === filter;
+        item.classList.toggle('show', match);
+        if (match) visible++;
+      });
+      resCount.textContent = visible;
+    });
+  });
+
+  // mobile hamburger menu
+  const burgerBtn = document.getElementById("burgerBtn");
+  const mobilePanel = document.getElementById("mobilePanel");
+  burgerBtn.addEventListener("click", () => {
+    const isOpen = burgerBtn.classList.toggle("open");
+    mobilePanel.classList.toggle("open");
+    burgerBtn.setAttribute("aria-expanded", isOpen ? "true" : "false");
+    burgerBtn.setAttribute("aria-label", isOpen ? "Zamknij menu" : "Otwórz menu");
+    mobilePanel.toggleAttribute("inert", !isOpen);
+  });
+  mobilePanel.querySelectorAll("a").forEach(link => {
+    link.addEventListener("click", () => {
+      burgerBtn.classList.remove("open");
+      mobilePanel.classList.remove("open");
+      burgerBtn.setAttribute("aria-expanded", "false");
+      burgerBtn.setAttribute("aria-label", "Otwórz menu");
+      mobilePanel.setAttribute("inert", "");
+    });
+  });
+</script>
+
+</body>
+</html>

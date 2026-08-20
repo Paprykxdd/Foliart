@@ -1,0 +1,20 @@
+# robots.txt — Foliart
+#
+# WZÓR DO UZUPEŁNIENIA PRZED WDROŻENIEM:
+# 1. Zamień placeholder "https://foliart.pl" w linii Sitemap na rzeczywistą domenę produkcyjną
+# 2. Jeśli witryna będzie zawierała panel logowania/administracyjny (np. wp-admin
+#    w WordPressie), dodaj go do listy Disallow poniżej
+# 3. Wszystkie 4 podstrony portfolio (Meble, Samochody, Szklenia, Projekty komercyjne)
+#    oraz strona główna mają być w pełni indeksowane — nic w obecnej architekturze
+#    nie wymaga blokowania
+
+User-agent: *
+Allow: /
+
+# Przykładowe wyłączenia do rozważenia przy wdrożeniu w WordPress (odkomentować, jeśli potrzebne):
+# Disallow: /wp-admin/
+# Disallow: /wp-includes/
+# Disallow: /?s=
+# Disallow: /*?*
+
+Sitemap: https://foliart.pl/sitemap.xml

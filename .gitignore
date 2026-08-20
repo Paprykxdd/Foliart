@@ -1,0 +1,114 @@
+# =============================================================================
+# FOLIART — .gitignore
+# =============================================================================
+# Wyklucza wrażliwe pliki i niepotrzebne artefakty z repozytorium Git.
+# Umieść ten plik w katalogu głównym projektu przed pierwszym git init.
+# =============================================================================
+
+
+# -----------------------------------------------------------------------------
+# SEKRETY I ZMIENNE ŚRODOWISKOWE — NIGDY nie commituj tych plików
+# -----------------------------------------------------------------------------
+.env
+.env.local
+.env.production
+.env.staging
+.env.*.local
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.json
+secrets.yaml
+credentials.json
+
+
+# -----------------------------------------------------------------------------
+# WORDPRESS — pliki konfiguracyjne z danymi dostępowymi
+# -----------------------------------------------------------------------------
+wp-config.php
+wp-config-local.php
+.htpasswd
+
+
+# -----------------------------------------------------------------------------
+# WIDEO ŹRÓDŁOWE — duże pliki binarne nie należą do repozytorium kodu
+# Przechowuj na zewnętrznym storage (Google Drive, S3, Cloudflare R2)
+# -----------------------------------------------------------------------------
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+!assets/foliart_hero.mp4
+
+# Zgłoszenia z formularza (dane osobowe)
+data/inquiries.json
+data/counter.json
+
+
+# -----------------------------------------------------------------------------
+# SYSTEMY OPERACYJNE
+# -----------------------------------------------------------------------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+
+# -----------------------------------------------------------------------------
+# EDYTORY KODU
+# -----------------------------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.sublime-workspace
+
+
+# -----------------------------------------------------------------------------
+# NODE.JS (jeśli używane narzędzia budowania)
+# -----------------------------------------------------------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+.npm
+
+
+# -----------------------------------------------------------------------------
+# LOGI I CACHE
+# -----------------------------------------------------------------------------
+*.log
+logs/
+.cache/
+.parcel-cache/
+dist/
+build/
+
+
+# -----------------------------------------------------------------------------
+# PLIKI TESTOWE I TYMCZASOWE
+# -----------------------------------------------------------------------------
+*.tmp
+*.temp
+test-output/
+coverage/
+
+
+# =============================================================================
+# NOTATKA
+# =============================================================================
+# Po dodaniu .gitignore do projektu, sprawdź historię Git pod kątem sekretów:
+#   git log --all --full-history -- "**/*.env"
+#   npx trufflesecurity/trufflehog git file://. --only-verified
+# Jeśli sekret trafił do historii Git — nie wystarczy go usunąć z kodu.
+# Konieczna jest rotacja klucza (wygenerowanie nowego) oraz
+# użycie git filter-repo do usunięcia go z historii commitów.
+# =============================================================================
